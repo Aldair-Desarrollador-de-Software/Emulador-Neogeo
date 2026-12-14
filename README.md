@@ -8,6 +8,15 @@
 
 > ⚠️ Este proyecto **no incluye juegos ni BIOS**. Usa únicamente copias que poseas legalmente.
 
+## 📥 Descargas
+
+| Archivo | Enlace |
+|---|---|
+| 📦 APK para instalar en el teléfono | [Descargar APK](https://drive.google.com/file/d/1j6Ncg_e-OWeRMW2yOFwtpetRj63Vd4Na/view?usp=sharing) |
+| 🧩 Proyecto completo (Android Studio) | [Descargar proyecto](https://drive.google.com/file/d/1n9SU-_wbvJTYRCByeu2GgkH1dQ0eZg18/view?usp=sharing) |
+
+Para instalar el APK, ábrelo en el teléfono y permite la instalación desde esa fuente.
+
 ## 📱 Capturas de pantalla
 
 La app en ejecución con KOF 2002 Magic Plus II, en el emulador de Android Studio (Pixel 3a, API 36).
